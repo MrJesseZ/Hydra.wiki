@@ -1,3 +1,5 @@
+![](https://i.imgur.com/w3yhpiC.png)
+
 ## Commands and Permissions
 | Command | Allias | Permission | Description |
 | --- | --- | --- | --- |
