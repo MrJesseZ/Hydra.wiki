@@ -1,1 +1,1 @@
-Spigot link is coming soon!!
+https://www.spigotmc.org/resources/hydra.49330/
