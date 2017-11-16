@@ -3,9 +3,9 @@
 ## Commands and Permissions
 | Command | Allias | Permission | Description |
 | --- | --- | --- | --- |
-| `.help` | ? | hydrachat.cmd.help | Show you all information you need! |
+| `.help` | ? | hydra.cmd.help | Show you all information you need! |
 | `.rlconfig` | .reloadconfig | configuration.reload | Reload the Config.yml |
 |  | .configreload |  |  |
-| `/hydra` | - | hydrachat.use | This commands opends the GUI to control the chat. |
-| `/pmc` | - | hydrachat.admin | - |
-| `/smc` | - | hydrachat.admin | - |
+| `/hydra` | - | hydra.use | This commands opends the GUI to control the chat. |
+| `/pmc` | - | hydra.admin | - |
+| `/smc` | - | hydra.admin | - |
