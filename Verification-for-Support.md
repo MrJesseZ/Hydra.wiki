@@ -21,4 +21,4 @@ _**--Don't copy this key it will not work for you!!--**_
 
 ![](https://i.imgur.com/AtHOgsX.png)
 
-6. When you are verified you can ask us in the #UltraPermissions Channel for help
+6. When you are verified you can ask us in the #HyrdaChat Channel for help
